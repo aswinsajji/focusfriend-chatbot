@@ -1,0 +1,6 @@
+cd /c/Users/aswin/OneDrive/Desktop/adhd-microcoach/backend
+node index.js
+
+
+cd /c/Users/aswin/OneDrive/Desktop/adhd-microcoach/frontend
+npm start
